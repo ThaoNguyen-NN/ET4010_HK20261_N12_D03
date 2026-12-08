@@ -1,11 +1,4 @@
-# [TEST-01] Đặc Tả Định Nghĩa Metrics Và Log Format
-
-* **Dự án:** `ET4010_HK20261_N12_D03`
-* **Issue tham chiếu:** `#27` (Phụ thuộc: `#1`)
-* **Phụ trách:** Người 4
-* **Mục đích:** Chuẩn hóa bộ chỉ số đánh giá hiệu năng mạng/giao thức (Metrics), quy ước điều kiện bão hòa và định dạng xuất dữ liệu nhật ký (Log Format) phục vụ quá trình mô phỏng, kiểm thử và vẽ biểu đồ phân tích.
-
----
+# [TEST-01] Định Nghĩa Metrics Và Log Format
 
 ## 1. Định Nghĩa Bộ Chỉ Số Hiệu Năng (Metrics)
 
